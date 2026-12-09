@@ -9,7 +9,7 @@
 [![Matplotlib](https://img.shields.io/badge/Matplotlib-3.7%2B-11557C)](https://matplotlib.org/)
 [![WordCloud](https://img.shields.io/badge/WordCloud-1.9%2B-4B8BBE)](https://github.com/amueller/word_cloud)
 
-![📸](output/02_heatmap_similitud_metadata_soup.png.jpg)
+![📸](output/02_heatmap_similitud_metadata_soup.png)
 
 Sistema de recomendación progresivo que cubre fundamentos, filtrado basado en contenido y técnicas de NLP, construido con un dataset de ~45,000 películas.
 
